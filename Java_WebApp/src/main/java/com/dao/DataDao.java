@@ -246,14 +246,5 @@ public class DataDao implements DaoInterface {
 		}
 		
 		return count;
-	}
-
-
-
-	
-
-
-
-
-	
+	}	
 }
